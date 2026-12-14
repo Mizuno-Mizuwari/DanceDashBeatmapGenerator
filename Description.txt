@@ -1,0 +1,1 @@
+Dance Dash Beatmap Generator — Automatically generate Dance Dash beatmaps (custom songs) from YouTube URLs or local audio files. AI is used in some of the deliverables. 
