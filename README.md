@@ -7,7 +7,7 @@ YouTube の URL またはローカル音声ファイルから、DanceDash 用の
 
 EXE DL: https://github.com/Mizuno-Mizuwari/DanceDashBeatmapGenerator/releases
 
-[Transelated this guide for EN-players](#for_en)
+[Translated this guide for EN-players](#for_en)
 
 ## 出力されるもの
 
